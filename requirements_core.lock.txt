@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+cvxpy==1.7.2
+# OSQP and Clarabel historical package versions were not captured in the original environment record.
+# Solver options and validation outputs are fixed in metadata/model_generation_and_analysis_specification.json.
