@@ -1,0 +1,11 @@
+FINAL NUMERICAL AUDIT
+=====================
+Status: PASS
+
+Max OSQP-CLARABEL scaled objective difference: 9.094e-10
+Max OSQP primal residual: 1.959e-09
+Max OSQP dual residual: 1.771e-09
+Max summary mean-gap reconciliation error: 8.752e-17
+Max size-analysis OSQP-CLARABEL scaled objective difference: 3.476e-09
+
+No duplicate keys, count mismatches, non-finite values, feasibility failures, reference disagreements, archive mismatches, or summary inconsistencies were detected.

@@ -1,0 +1,75 @@
+{
+  "python": "3.13.5 (main, May  5 2026, 21:05:52) [GCC 14.2.0]",
+  "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "cvxpy": "1.7.2",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "alphas": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "regimes": {
+    "Economic": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "Balanced": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "GreenRisk": [
+      0.2,
+      0.3,
+      0.5
+    ]
+  },
+  "feas_tol": 1e-06,
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "reference_solvers": [
+    "OSQP",
+    "CLARABEL"
+  ]
+}

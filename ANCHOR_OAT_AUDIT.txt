@@ -1,0 +1,10 @@
+ONE-AT-A-TIME ANCHOR AUDIT
+============================
+Status: PASS
+Rows: 3780 (540 baseline + 3,240 perturbed solver records)
+Duplicate keys: 0
+All finite: True
+Feasible rate: 1.000000
+Maximum scaled violation: 4.292e-13
+Maximum summary reconciliation error: 8.506e-17
+Ranking preservation: 54/54

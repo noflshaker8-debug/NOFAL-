@@ -1,0 +1,4 @@
+domain,n_seed,positive_differences,negative_differences,zero_differences,wilcoxon_W,wilcoxon_p_exact,sign_test_p_exact,wilcoxon_zero_method,wilcoxon_method,continuity_correction,alternative,scipy_version,wilcoxon_p_holm,sign_test_p_holm
+Export,30,30,0,0,0.0,1.862645149230957e-09,1.862645149230957e-09,pratt,exact,False,two-sided,1.17.0,5.587935447692871e-09,5.587935447692871e-09
+Portfolio,30,0,30,0,0.0,1.862645149230957e-09,1.862645149230957e-09,pratt,exact,False,two-sided,1.17.0,5.587935447692871e-09,5.587935447692871e-09
+Dispatch,30,30,0,0,0.0,1.862645149230957e-09,1.862645149230957e-09,pratt,exact,False,two-sided,1.17.0,5.587935447692871e-09,5.587935447692871e-09
